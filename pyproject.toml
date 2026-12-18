@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-newsletter-mvp"
+version = "0.1.0"
+description = "MVP automatizado de newsletter semanal sobre tendencias en inteligencia artificial usando Gemini"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.14.0",
+    "feedparser>=6.0.11",
+    "httpx>=0.28.0",
+    "jinja2>=3.1.6",
+    "pydantic>=2.10.0",
+    "python-dotenv>=1.1.0",
+    "PyYAML>=6.0.2",
+]
+
+[project.scripts]
+ai-newsletter = "newsletter.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

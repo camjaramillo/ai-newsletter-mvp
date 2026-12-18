@@ -1,0 +1,63 @@
+# Lista editable de fuentes confiables de IA (RSS / Atom).
+# Puedes agregar nuevas fuentes, cambiar `max_items` o poner `enabled: false` para pausar cualquiera.
+
+sources:
+  - name: OpenAI News
+    url: https://openai.com/news/rss.xml
+    category: Laboratorios
+    enabled: true
+    max_items: 6
+
+  - name: Google AI Blog
+    url: https://blog.google/technology/ai/rss/
+    category: Laboratorios
+    enabled: true
+    max_items: 6
+
+  - name: Hugging Face Blog
+    url: https://huggingface.co/blog/feed.xml
+    category: Open Source
+    enabled: true
+    max_items: 6
+
+  - name: Simon Willison's Weblog
+    url: https://simonwillison.net/atom/entries/
+    category: Ingeniería y Práctica
+    enabled: true
+    max_items: 5
+
+  - name: Ahead of AI (Sebastian Raschka)
+    url: https://magazine.sebastianraschka.com/feed
+    category: Investigación Aplicada
+    enabled: true
+    max_items: 4
+
+  - name: One Useful Thing (Ethan Mollick)
+    url: https://www.oneusefulthing.org/feed
+    category: Estrategia y Uso Práctico
+    enabled: true
+    max_items: 4
+
+  - name: Latent Space
+    url: https://www.latent.space/feed
+    category: Ingeniería de IA
+    enabled: true
+    max_items: 4
+
+  - name: Import AI
+    url: https://importai.substack.com/feed
+    category: Tendencias e Investigación
+    enabled: true
+    max_items: 4
+
+  - name: MIT Technology Review - AI
+    url: https://www.technologyreview.com/topic/artificial-intelligence/feed
+    category: Análisis e Industria
+    enabled: true
+    max_items: 5
+
+  - name: NVIDIA AI Blog
+    url: https://blogs.nvidia.com/blog/category/deep-learning/feed/
+    category: Infraestructura y Modelos
+    enabled: true
+    max_items: 4

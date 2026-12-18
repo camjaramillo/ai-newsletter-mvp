@@ -1,0 +1,21 @@
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Secretos y configuración local
+.env
+.env.local
+
+# Salidas locales de vista previa
+output/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
