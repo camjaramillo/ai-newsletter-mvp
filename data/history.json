@@ -1,4 +1,42 @@
 {
-  "sent_urls": {},
-  "issues": []
+  "sent_urls": {
+    "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity": {
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "source_name": "Latent Space",
+      "sent_at": "2026-12-18T05:14:27.629245+00:00"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source_name": "Google AI Blog",
+      "sent_at": "2026-12-18T05:14:27.629245+00:00"
+    },
+    "https://latent.space/p/langchain-agents": {
+      "url": "https://latent.space/p/langchain-agents/",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "source_name": "Latent Space",
+      "sent_at": "2026-12-18T05:14:27.629245+00:00"
+    },
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": {
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source_name": "Simon Willison's Weblog",
+      "sent_at": "2026-12-18T05:14:27.629245+00:00"
+    },
+    "https://technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": {
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "source_name": "MIT Technology Review - AI",
+      "sent_at": "2026-12-18T05:14:27.629245+00:00"
+    }
+  },
+  "issues": [
+    {
+      "issue_date": "18 de diciembre de 2026",
+      "subject": "Ciberseguridad defensiva con Gemini Titanium y tendencias de IA",
+      "sent_at": "2026-12-18T05:14:27.629245+00:00",
+      "article_count": 5
+    }
+  ]
 }
