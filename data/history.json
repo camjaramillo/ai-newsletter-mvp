@@ -29,6 +29,42 @@
       "title": "Bots have taken over the internet. The data confirms it",
       "source_name": "MIT Technology Review - AI",
       "sent_at": "2026-12-18T05:14:27.629245+00:00"
+    },
+    "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator": {
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "source_name": "Latent Space",
+      "sent_at": "2026-12-21T20:51:38.176318+00:00"
+    },
+    "https://latent.space/p/yc-ai": {
+      "url": "https://latent.space/p/yc-ai/",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "source_name": "Latent Space",
+      "sent_at": "2026-12-21T20:51:38.176318+00:00"
+    },
+    "https://openai.com/index/introducing-gpt-live-1-2": {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source_name": "OpenAI News",
+      "sent_at": "2026-12-21T20:51:38.176318+00:00"
+    },
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source_name": "Hugging Face Blog",
+      "sent_at": "2026-12-21T20:51:38.176318+00:00"
+    },
+    "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead": {
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "source_name": "MIT Technology Review - AI",
+      "sent_at": "2026-12-21T20:51:38.176318+00:00"
+    },
+    "https://latent.space/p/databricks-unity-ontology": {
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "source_name": "Latent Space",
+      "sent_at": "2026-12-21T20:51:38.176318+00:00"
     }
   },
   "issues": [
@@ -37,6 +73,12 @@
       "subject": "Ciberseguridad defensiva con Gemini Titanium y tendencias de IA",
       "sent_at": "2026-12-18T05:14:27.629245+00:00",
       "article_count": 5
+    },
+    {
+      "issue_date": "21 de diciembre de 2026",
+      "subject": "La evolución de Y Combinator hacia la IA y los nuevos modelos full-duplex",
+      "sent_at": "2026-12-21T20:51:38.176318+00:00",
+      "article_count": 6
     }
   ]
 }
